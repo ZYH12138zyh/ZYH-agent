@@ -1,0 +1,25 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# ===== 运行时数据（不提交） =====
+chroma_db/
+chat_histories/
+reservations/
+data/
+md5.text
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 系统 / 杂项 =====
+.DS_Store
+Thumbs.db
+*.log
